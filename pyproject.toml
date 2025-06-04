@@ -1,0 +1,19 @@
+[tool.poetry]
+name = "heart-disease-detection"
+version = "0.1.0"
+description = ""
+authors = ["ErikB1 <erik.babasyan.02@gmail.com>"]
+readme = "README.md"
+packages = [{include = "heart_disease_detection"}]
+
+[tool.poetry.dependencies]
+python = "^3.10"
+scikit-learn = "^1.6.1"
+pandas = "^2.2.3"
+seaborn = "^0.13.2"
+matplotlib = "^3.10.3"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
