@@ -1,5 +1,3 @@
-# src/models/train_and_evaluate.py
-
 import json
 from pathlib import Path
 from pprint import pprint
@@ -258,7 +256,6 @@ def main(save_dir: str = None):
 
 
 if __name__ == "__main__":
-    # Example: python -m src.models.train_and_evaluate --save_dir=../my_models
     import argparse
 
     parser = argparse.ArgumentParser(

@@ -57,7 +57,6 @@ def summarize_data(save_fig_dir: Optional[str] = None) -> None:
 
 
 if __name__ == "__main__":
-    # Example usage: python -m src.summarize_data --save_fig_dir=../figures
     import argparse
 
     parser = argparse.ArgumentParser(description="Summarize heart disease dataset.")
